@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YG Odontologia · Centro, Duque de Caxias — Prévia</title>
+<meta name="description" content="Odontologia para a família toda no Centro de Duque de Caxias, com espaço kids. Agende pelo WhatsApp.">
+<style>
+:root{--blue:#0637d6;--sky:#37c8ff;--sun:#ffd21f;--ink:#071233;--paper:#f4f8ff;--pink:#ff5d8f}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:'Arial Black',Arial,sans-serif;background:var(--paper);color:var(--ink)}
+.prev{background:var(--ink);color:var(--sun);font:800 12px Arial,sans-serif;text-align:center;padding:10px 16px;letter-spacing:.05em}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 5vw;font:800 12px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+.logo{font-size:26px;letter-spacing:-.03em}.logo span{background:var(--sun);border:3px solid var(--ink);border-radius:12px;padding:2px 10px;box-shadow:4px 4px 0 var(--ink)}
+.hero{background:var(--blue);color:#fff;padding:7vh 5vw 10vh;position:relative;overflow:hidden}
+.hero:before{content:"YG";position:absolute;right:-3vw;top:-6vh;font-size:clamp(220px,42vw,520px);line-height:1;color:transparent;-webkit-text-stroke:3px rgba(255,255,255,.28);letter-spacing:-.08em;pointer-events:none}
+.dots{position:absolute;left:5vw;bottom:34px;width:150px;height:60px;background:radial-gradient(var(--sun) 5px,transparent 6px) 0 0/28px 28px;opacity:.9}
+.kicker{font:800 12px Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--sun);position:relative}
+h1{font-size:clamp(46px,10.5vw,118px);line-height:.98;letter-spacing:-.02em;margin:22px 0;position:relative;max-width:920px}
+h1 .hl{background:var(--sun);color:var(--ink);padding:0 16px;border-radius:18px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.sub{font:400 clamp(16px,2.4vw,21px)/1.65 Arial,sans-serif;max-width:580px;color:#dbe7ff;position:relative}
+.cta{display:inline-block;margin-top:36px;background:var(--sun);color:var(--ink);font:900 18px Arial,sans-serif;padding:19px 32px;border-radius:99px;text-decoration:none;border:3px solid var(--ink);box-shadow:7px 7px 0 var(--ink);transition:.15s;position:relative}
+.cta:hover{transform:translate(3px,3px);box-shadow:4px 4px 0 var(--ink)}
+.strip{background:var(--sun);border-block:3px solid var(--ink);font:900 14px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:14px 0;overflow:hidden;white-space:nowrap}
+.strip span{display:inline-block;animation:m 18s linear infinite}@keyframes m{to{transform:translateX(-50%)}}
+section{padding:8vh 5vw}h2{font-size:clamp(34px,6vw,60px);line-height:1.04;letter-spacing:-.01em;margin-bottom:16px}
+.lead{font:400 18px/1.7 Arial,sans-serif;color:#33436e;max-width:660px;margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#fff;border:3px solid var(--ink);border-radius:26px;padding:30px 26px;box-shadow:8px 8px 0 var(--sky);transition:.2s}
+.card:nth-child(2){box-shadow:8px 8px 0 var(--sun)}.card:nth-child(3){box-shadow:8px 8px 0 var(--pink)}.card:nth-child(4){box-shadow:8px 8px 0 var(--blue)}
+.card:hover{transform:translate(-3px,-3px)}
+.card .ic{font-size:40px}.card h3{font-size:24px;margin:14px 0 10px}
+.card p{font:400 16px/1.65 Arial,sans-serif;color:#33436e}
+.tag{display:inline-block;margin-top:16px;font:800 11px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;background:var(--paper);border:2px dashed var(--blue);color:var(--blue);border-radius:99px;padding:5px 11px}
+.kids{background:var(--ink);color:#fff;border-radius:44px;margin:0 3vw;padding:8vh 6vw;position:relative;overflow:hidden}
+.kids h2{color:var(--sun)}.kids p{font:400 19px/1.7 Arial,sans-serif;max-width:660px;color:#cdd9ff}
+.kids .bubbles{font-size:clamp(34px,7vw,64px);letter-spacing:.15em;margin-top:26px}
+.planos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.plano{border:3px dashed var(--blue);border-radius:26px;padding:30px 26px;background:#fff}
+.plano h3{font-size:22px;color:var(--blue);margin-bottom:10px}.plano p{font:400 16px/1.65 Arial,sans-serif;color:#33436e}
+.where{font:400 18px/1.85 Arial,sans-serif;color:#33436e}.where a{color:var(--blue);font-weight:800}
+.final{text-align:center;background:var(--sky);border-block:3px solid var(--ink)}
+footer{padding:6vh 5vw 120px;font:400 14px/1.8 Arial,sans-serif;color:#33436e}
+.sticky{position:fixed;left:14px;right:14px;bottom:14px;background:var(--ink);color:#fff;border-radius:99px;padding:12px 12px 12px 24px;display:flex;justify-content:space-between;align-items:center;gap:10px;font:800 15px Arial,sans-serif;text-decoration:none;box-shadow:0 18px 40px rgba(7,18,51,.4);z-index:9}
+.sticky b{background:var(--sun);color:var(--ink);padding:12px 20px;border-radius:99px;white-space:nowrap}
+@media(prefers-reduced-motion:reduce){.strip span{animation:none}.card,.cta{transition:none}}
+</style></head><body>
+<div class="prev">PRÉVIA DE SITE — conceito para aprovação. Cores, fotos, textos e tratamentos podem mudar.</div>
+<header class="top"><div class="logo"><span>YG</span> Odontologia</div><div>Centro · Duque de Caxias</div></header>
+<main class="hero">
+<p class="kicker">Odontologia para a família toda</p>
+<h1>Do primeiro dentinho ao <span class="hl">sorriso dos pais.</span></h1>
+<p class="sub">No Centro de Caxias, uma clínica pensada para a família inteira: espaço kids para os pequenos perderem o medo e cuidado completo para os adultos voltarem a sorrir sem pensar duas vezes.</p>
+<a class="cta" href="https://api.whatsapp.com/send?phone=5521965124460&text=Ol%C3%A1%21%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20YG%20Odontologia.%20Pode%20me%20passar%20os%20hor%C3%A1rios%20dispon%C3%ADveis%3F">Agendar avaliação no WhatsApp →</a><div class="dots" aria-hidden="true"></div>
+</main>
+<div class="strip" aria-hidden="true"><span>Espaço kids ★ Família toda ★ Centro de Caxias ★ Avaliação pelo WhatsApp ★&nbsp;Espaço kids ★ Família toda ★ Centro de Caxias ★ Avaliação pelo WhatsApp ★&nbsp;</span></div>
+
+<section><h2>Um sorriso para<br>cada fase da vida</h2>
+<p class="lead">Tratamentos abaixo são sugestões desta prévia e serão confirmados com a clínica antes da publicação.</p>
+<div class="grid">
+<article class="card"><div class="ic">🧒</div><h3>Odontopediatria</h3><p>Primeira experiência no dentista leve e divertida, no ritmo da criança.</p><span class="tag">A confirmar</span></article>
+<article class="card"><div class="ic">🪥</div><h3>Limpeza e prevenção</h3><p>A rotina que mantém o sorriso da família longe de problema e de dor.</p><span class="tag">A confirmar</span></article>
+<article class="card"><div class="ic">😁</div><h3>Ortodontia</h3><p>Alinhar os dentes e a mordida com acompanhamento próximo, sem mistério.</p><span class="tag">A confirmar</span></article>
+<article class="card"><div class="ic">✨</div><h3>Estética e reabilitação</h3><p>Clareamento, restaurações e implantes para recuperar confiança ao sorrir.</p><span class="tag">A confirmar</span></article>
+</div></section>
+
+<section class="kids"><h2>Espaço kids:<br>medo de dentista fica na porta.</h2>
+<p>Quando a criança se sente em um lugar feito para ela, a consulta vira brincadeira séria: ela coopera, os pais relaxam e o cuidado com os dentes vira hábito para a vida toda.</p>
+<div class="bubbles" aria-hidden="true">🫧 🦷 🫧 ⭐ 🫧</div></section>
+
+<section><h2>Planos para cuidar<br>sem apertar o mês</h2>
+<p class="lead">A YG divulga planos para facilitar o tratamento da família. Nesta prévia, os formatos abaixo são apenas espaços reservados: condições reais serão confirmadas com a clínica.</p>
+<div class="planos">
+<div class="plano"><h3>Plano família</h3><p>Espaço para apresentar a cobertura para pais e filhos. <span class="tag">A confirmar</span></p></div>
+<div class="plano"><h3>Plano individual</h3><p>Espaço para apresentar a cobertura para uma pessoa. <span class="tag">A confirmar</span></p></div>
+<div class="plano"><h3>Condições</h3><p>Espaço para carências, rede e formas de pagamento. <span class="tag">A confirmar</span></p></div>
+</div></section>
+
+<section><h2>Onde fica</h2>
+<p class="where"><strong>YG Odontologia</strong><br>
+Av. Governador Leonel de Moura Brizola, 1898, sala 301 — Centro, Duque de Caxias/RJ<br>
+WhatsApp: <a href="https://api.whatsapp.com/send?phone=5521965124460&text=Ol%C3%A1%21%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20YG%20Odontologia.%20Pode%20me%20passar%20os%20hor%C3%A1rios%20dispon%C3%ADveis%3F">(21) 96512-4460</a><br>
+Instagram: <a href="https://www.instagram.com/ygodontologiaa" target="_blank" rel="noopener">@ygodontologiaa</a></p></section>
+
+<section class="final"><h2>Bora cuidar do sorriso<br>da família toda?</h2>
+<a class="cta" href="https://api.whatsapp.com/send?phone=5521965124460&text=Ol%C3%A1%21%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20YG%20Odontologia.%20Pode%20me%20passar%20os%20hor%C3%A1rios%20dispon%C3%ADveis%3F">Chamar no WhatsApp agora →</a></section>
+
+<footer><strong>Prévia preparada por Eduardo.</strong><br>
+Esta é uma prévia de site feita para aprovação: cores, fotos, textos e tratamentos podem mudar, e os serviços e planos marcados como “a confirmar” ainda serão validados com a clínica. Nenhuma informação aqui é oferta final.</footer>
+<a class="sticky" href="https://api.whatsapp.com/send?phone=5521965124460&text=Ol%C3%A1%21%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20YG%20Odontologia.%20Pode%20me%20passar%20os%20hor%C3%A1rios%20dispon%C3%ADveis%3F"><span>Agendar para você ou seu filho?</span><b>WhatsApp →</b></a>
+</body></html>
